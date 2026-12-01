@@ -2,7 +2,7 @@
 
 Proyecto universitario de riego automático para macetas grandes (3–4 plantas) en departamentos.
 
-**Página web en vivo:** [https://TU_USUARIO.github.io/SIRAM-IoT/](https://aldayervargas.github.io/SIRAM-IoT/)
+**Página web en vivo:** https://aldayervargas.github.io/SIRAM-IoT/
 
 ## Componentes
 - ESP32 DevKitC V4
